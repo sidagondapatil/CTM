@@ -1,0 +1,16 @@
+#box1{
+    border: 3px solid red;
+    height:50%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#box2{
+    border: 3px solid red;
+    height:50%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
